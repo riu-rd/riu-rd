@@ -1,6 +1,10 @@
-<h1 align="center">Hi 👋, I'm Riu</h1>
-<h3 align="center">Data Scientist & AI Engineer</h3>
+<h1 align="center">Darius Ardales</h1>
+<h3 align="center">Data Scientist & Applied AI Engineer · Production ML, Survival Analysis & Multi-Agent Systems</h3>
+
 <p align="center">
+  <a href="https://dariusardales.me/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://linkedin.com/in/riu-rd" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -8,188 +12,116 @@
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
   <a href="mailto:darius.vincent5@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://dariusardales.me/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=riu-rd&label=Profile%20views&color=0e75b6&style=flat" alt="riu-rd" />
-  <img src="https://img.shields.io/github/followers/riu-rd?label=Followers&style=social" alt="followers" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Cloud-Associate_Cloud_Engineer-4285F4?style=flat-square&logo=google-cloud&logoColor=white" alt="Google Cloud ACE"/>
+  <img src="https://img.shields.io/badge/Gen_AI_Elite_Club-Top_100_APAC_2026-34A853?style=flat-square&logo=google&logoColor=white" alt="Gen AI Elite Club"/>
+  <img src="https://img.shields.io/github/followers/riu-rd?label=Followers&style=flat-square" alt="GitHub Followers"/>
 </p>
 
 ---
 
-### 🚀 About Me
-
-<!-- - 🔭 Currently working as **Data Scientist at UnionBank of the Philippines** -->
-- 🏆 **Winner** of BPI DATA Wave 2025 & Maya Big 3 Startup Showdown
-- 📚 Published researcher in **IEEE** and **CSP** on AI/ML topics
-- 🌱 Learning **Survival Analysis, Time-Series Forecasting, Agentic RAG Systems, and Advanced Deep Learning**
-- 👯 Open to collaborate on **AI Engineering Projects, Gen AI Applications, and Data Science Solutions**
-- 📫 Reach me at **darius.vincent5@gmail.com**
-
----
-
-### 🏅 Achievements & Awards
+### Impact at a Glance
 
 <table>
   <tr>
-    <td align="center">🥇</td>
-    <td><b>BPI DATA Wave 2025 1st Place Winner</b><br/>Hyper-Personalization & Customer Experience Track</td>
-  </tr>
-  <tr>
-    <td align="center">🏆</td>
-    <td><b>Maya Big 3 Startup Showdown Winner</b><br/>AI-powered FinTech Solution</td>
-  </tr>
-  <tr>
-    <td align="center">📰</td>
-    <td><b>3 Published Research Papers</b><br/>IEEE, CSP Publications</td>
+    <td align="center" width="33%">
+      <h3>USD 1M+ (PHP 65M+)</h3>
+      <sub>Combined annual revenue & retention impact from production ML models</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>GCP ACE · Top 100 APAC</h3>
+      <sub>Google Cloud Certified Associate Cloud Engineer & Gen AI Elite Club</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>2× Winner · 2 Papers</h3>
+      <sub>BPI DATA Wave 2025, Maya Big 3 Winner · IEEE & CSP Published</sub>
+    </td>
   </tr>
 </table>
 
----
-
-### 💼 Professional Experience
-
-
-| Role | Company | Period |
-|------|---------|--------|
-| **Data Scientist** | UnionBank of the Philippines | Nov 2025 - Present |
-| **Co-Founder** | Quasar | Apr 2026 - Present |
-| **Data Science & AI Intern** | Bank of the Philippine Islands (BPI) | May 2025 - Aug 2025 |
-| **Freelance AI Evaluator** | Outlier (Scale AI) | Aug 2024 - May 2025 |
-| **Software Engineer Intern** | Thinking Machines Data Science | Jun 2024 - Aug 2024 |
+### Core Focus
+- **Production ML & Statistical Modeling:** Discrete-time survival analysis, time-series revenue forecasting, and quarterly retention A/B testing in regulated banking environments.
+- **Applied AI & Multi-Agent Systems:** Agentic RAG pipelines, Google ADK / A2A multi-agent orchestration, and LLM evaluation workflows.
+- **Cloud & MLOps:** Central-bank auditable deployments across **AWS SageMaker**, **Google Cloud (Vertex AI, Cloud Run)**, **Snowflake**, and **Docker**.
 
 ---
 
-### 🛠️ Technical Skills
+### Professional Experience
 
-#### **Languages**
+| Role | Organization | Period | Key Impact |
+|------|--------------|--------|------------|
+| **Data Scientist** | UnionBank of the Philippines | Nov 2025 – Present | Built discrete-time survival churn model (**PHP 25M+ / USD 390K+** est. annual savings); refactored quarterly sales forecasting (**PHP 40M+ / USD 625K+** annual incremental sales); co-designed retention A/B tests and helped align auditable AWS SageMaker deployments. |
+| **Data Science & AI Intern** | Bank of the Philippine Islands (BPI) | May 2025 – Aug 2025 | Deployed Copilot Studio prioritization model (**40%** projected speedup in DS project selection); architected GCP/Azure audio-to-insights NLP pipeline. |
+| **AI Writing Evaluator & Trainer** | Outlier | Aug 2024 – May 2025 | Evaluated **80+ weekly** Meta AI outputs for RLHF pipelines; promoted to **Senior Reviewer** and **Oracle** top-contributor tier. |
+| **Software Engineer Intern** | Thinking Machines Data Science | Jun 2024 – Aug 2024 | Built custom web app alternative to HotDesk, optimizing office utilization for an estimated **60% cost reduction**. |
+
+---
+
+### Selected Projects & Publications
+
+| Project / Paper | Focus | Key Result |
+|-----------------|-------|------------|
+| **BPI DATA Wave 2025** *(1st Place)* | Google ADK · A2A Multi-Agent | Proactive AI support architecture modeled to cut **cost-per-case by 31%** and **2× customer NPS growth**. |
+| **Maya Big 3 Startup Showdown** *(Winner)* | FinTech AI · Credit Scoring | AI cashflow and credit analysis workflow targeting **2× faster loan decisions**. |
+| **Transformer Time-Series Thesis** *(DLSU)* | Deep Learning · Forecasting | Achieved **87% lower MSE** than Vanilla Transformer; outperformed Informer & Autoformer on unseen frequencies. |
+| **FSL Edge Recognition** *(CSP Published)* | Computer Vision · Quantization | **91% model-size reduction** (11.7 MB → 1.0 MB) via post-quantization; beat raw-frame CNN (**+74.51%**) & LSTM (**+68.75%**) using MediaPipe. |
+| **SentiMetry** *(IEEE Published)* | NLP · Sentiment Analysis | EmoRoBERTa + Bi-LSTM for 28-category emotion prediction; **81% user satisfaction** with personalized LLM feedback. |
+| **Central Bank Compass AI** *(Google Gen AI Capstone)* | Agentic RAG · Multi-Agent | Multi-agent pipeline distilling central bank policy reports into actionable financial insights. |
+| **PageLeaper** | Document RAG · Gemini | Processes **5+ PDFs/DOCX** concurrently with 20-chunk batch optimization using Gemini embeddings. |
+
+---
+
+### Certifications & Recognition
+
+- **Google Cloud Certified – Associate Cloud Engineer (ACE)** — Google Cloud *(2026 – 2029)*
+- **Google Cloud Gen AI Elite Club** — Top 100 Performer, Gen AI Academy APAC *(2026)*
+- **1st Place Winner, BPI DATA Wave 2025** — Hyper-Personalization & Customer Experience Track *(2025)*
+- **Winner, Maya Big 3 Startup Showdown** — AI Cashflow & Credit Analysis *(2025)*
+- **CS50's Introduction to Artificial Intelligence with Python** — Harvard Online *(12 AI projects spanning search, RL, CNNs, and NLP)*
+
+---
+
+### Technical Stack
+
+**Languages & APIs**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
-#### **AI/ML**
-![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-2D3748?style=for-the-badge&logo=chainlink&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+**ML, Gen AI & Statistics**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
+![Nixtla](https://img.shields.io/badge/Nixtla-0F172A?style=for-the-badge&logoColor=white)
+![scikit-survival](https://img.shields.io/badge/scikit--survival-2563EB?style=for-the-badge&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
-#### **Data & Cloud**
+**Cloud, Data & MLOps**  
+![AWS](https://img.shields.io/badge/AWS_SageMaker-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logo=database&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D0?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![W&B](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
-
-#### **Web & APIs**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Mistral API](https://img.shields.io/badge/Mistral_API-FF7000?style=for-the-badge&logo=mistralai&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
 ---
 
-### 🚀 Featured Projects
-
-<details>
-<summary><b>🤖 Central Bank Compass AI</b> (Google Gen AI Intensive Capstone)</summary>
-<ul>
-  <li>Multi-agent Agentic RAG system for central bank communications</li>
-  <li>Distills complex financial policies into actionable insights</li>
-</ul>
-</details>
-
-<details>
-<summary><b>📄 PageLeaper</b> (RAG System)</summary>
-<ul>
-  <li>Processes 5+ PDFs/DOCX simultaneously with 20-chunk batch optimization</li>
-  <li>Built with Gemini embeddings for enhanced document understanding</li>
-</ul>
-</details>
-
-<details>
-<summary><b>💳 Maya FinTech Solution</b> (Startup Showdown Winner)</summary>
-<ul>
-  <li>AI workflow for cashflow/credit analysis</li>
-  <li>Projected 70% loan decision speedup</li>
-</ul>
-</details>
-
-<details>
-<summary><b>🧠 Transformer Research</b> (Bachelor's Thesis)</summary>
-<ul>
-  <li>Achieved 87% lower MSE than Vanilla Transformer</li>
-  <li>Outperformed Informer/Autoformer on unseen frequencies</li>
-</ul>
-</details>
-
-<details>
-<summary><b>💭 SentiMetry</b> (IEEE Published)</summary>
-<ul>
-  <li>EmoRoBERTa + Bi-LSTM for 28-category emotion prediction</li>
-  <li>81% user satisfaction with empathetic LLM feedback</li>
-</ul>
-</details>
-
----
-
-### 📊 GitHub Analytics
+### GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=riu-rd&theme=nord&column=7&margin-w=15&margin-h=15" alt="riu-rd" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riu-rd&theme=tokyonight" alt="GitHub Profile Details" />
 </p>
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riu-rd&layout=compact&langs_count=8&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=riu-rd&theme=tokyonight" alt="riu-rd" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riu-rd&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=riu-rd&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riu-rd&theme=tokyonight" />
-</p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=riu-rd&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-### 🔗 Connect With Me
-
-<p align="left">
-<a href="https://linkedin.com/in/riu-rd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="riu-rd" height="30" width="40" /></a>
-<a href="https://kaggle.com/dariusardales" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="dariusardales" height="30" width="40" /></a>
-<a href="https://fb.com/riu.rd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="riu.rd" height="30" width="40" /></a>
-<a href="https://instagram.com/riu_rd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="riu_rd" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/riu-rd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="riu-rd" height="30" width="40" /></a>
-</p>
-
----
-
-<p align="center">
-  <i>⭐️ From <a href="https://github.com/riu-rd">@riu-rd</a></i>
 </p>
